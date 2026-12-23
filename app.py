@@ -15,7 +15,7 @@ st.set_page_config(
 st.title("🌿 Plant Disease Detection System")
 st.write("Upload a plant leaf image to predict its disease.")
 
-MODEL_PATH = "models/plant_disease_resnet50_finetuned.keras"
+MODEL_PATH = " "models/plant_disease_mobilenetv2.keras""
 
 @st.cache_resource
 def load_model():
