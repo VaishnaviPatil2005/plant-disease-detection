@@ -1,0 +1,77 @@
+{
+    "Pepper__bell___Bacterial_spot": {
+        "disease": "Bacterial Spot",
+        "cause": "Bacterial infection",
+        "recommendation": "Remove severely affected leaves, avoid overhead watering, and seek local agricultural advice."
+    },
+    "Pepper__bell___healthy": {
+        "disease": "Healthy Pepper Leaf",
+        "cause": "No disease detected by the model",
+        "recommendation": "Continue regular monitoring and proper crop care."
+    },
+    "Potato___Early_blight": {
+        "disease": "Early Blight",
+        "cause": "Fungal infection",
+        "recommendation": "Remove infected leaves, avoid wetting foliage, and consult an agricultural expert."
+    },
+    "Potato___Late_blight": {
+        "disease": "Late Blight",
+        "cause": "Fungal-like pathogen",
+        "recommendation": "Isolate affected plants where practical and seek prompt local agricultural advice."
+    },
+    "Potato___healthy": {
+        "disease": "Healthy Potato Leaf",
+        "cause": "No disease detected by the model",
+        "recommendation": "Maintain proper irrigation and regularly inspect the crop."
+    },
+    "Tomato_Bacterial_spot": {
+        "disease": "Bacterial Spot",
+        "cause": "Bacterial infection",
+        "recommendation": "Remove affected plant material and avoid overhead irrigation."
+    },
+    "Tomato_Early_blight": {
+        "disease": "Early Blight",
+        "cause": "Fungal infection",
+        "recommendation": "Remove affected leaves and improve air circulation around plants."
+    },
+    "Tomato_Late_blight": {
+        "disease": "Late Blight",
+        "cause": "Fungal-like pathogen",
+        "recommendation": "Seek prompt agricultural advice and avoid moving infected plant material."
+    },
+    "Tomato_Leaf_Mold": {
+        "disease": "Leaf Mold",
+        "cause": "Fungal infection",
+        "recommendation": "Improve ventilation and avoid excessive moisture on leaves."
+    },
+    "Tomato_Septoria_leaf_spot": {
+        "disease": "Septoria Leaf Spot",
+        "cause": "Fungal infection",
+        "recommendation": "Remove infected lower leaves and avoid overhead watering."
+    },
+    "Tomato_Spider_mites_Two_spotted_spider_mite": {
+        "disease": "Two-Spotted Spider Mites",
+        "cause": "Pest infestation",
+        "recommendation": "Inspect the undersides of leaves and seek advice on appropriate pest management."
+    },
+    "Tomato__Target_Spot": {
+        "disease": "Target Spot",
+        "cause": "Fungal infection",
+        "recommendation": "Remove affected leaves and improve airflow around plants."
+    },
+    "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+        "disease": "Tomato Yellow Leaf Curl Virus",
+        "cause": "Viral infection",
+        "recommendation": "Remove severely affected plants where advised and manage whitefly vectors."
+    },
+    "Tomato__Tomato_mosaic_virus": {
+        "disease": "Tomato Mosaic Virus",
+        "cause": "Viral infection",
+        "recommendation": "Remove infected plants as advised and sanitize tools between plants."
+    },
+    "Tomato_healthy": {
+        "disease": "Healthy Tomato Leaf",
+        "cause": "No disease detected by the model",
+        "recommendation": "Continue regular crop monitoring and good agricultural practices."
+    }
+}
